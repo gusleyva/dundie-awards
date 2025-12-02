@@ -1,10 +1,12 @@
 package com.ninjaone.dundie_awards.model;
 
+import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "activities")
+@Schema(description = "Activity or event model in the system")
 public class Activity {
 
     @Id

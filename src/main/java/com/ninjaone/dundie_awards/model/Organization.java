@@ -1,9 +1,11 @@
 package com.ninjaone.dundie_awards.model;
 
+import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.*;
 
 @Entity
 @Table(name = "organizations")
+@Schema(description = "Organization model within the company")
 public class Organization {
 
   @Id
@@ -12,6 +14,11 @@ public class Organization {
 
   @Column(name = "name")
   private String name;
+
+  // TODO - Add employees relationship
+  // @JsonManagedReference
+  // @OneToMany(mappedBy = "organization", fetch = FetchType.LAZY)
+  // private List<Employee> employees;
 
   public Organization() {
 

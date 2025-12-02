@@ -17,3 +17,36 @@ Become familiar with the application and it's characteristics. Use your favorite
 In the call, we will introduce new code to the application, and you will comment on issues with the endpoint. Please be ready to share your screen in the call with us with the application ready to run. 
 
 **Bonus:** Spot any issues or potential improvements you notice in the application while you're familiarizing yourself and make note of them for our call. We would love to see your input in how to make this application better.
+
+## How to run it
+
+### SDK Man
+```bash
+sdk current java
+#Using java version 11.0.23-amzn
+sdk list java
+sdk list java | grep 17
+sdk install java 17.0.17-amzn
+sdk use java 17.0.17-amzn
+```
+
+### Gradle
+```bash
+./gradlew clean build
+./gradlew bootRun
+```
+
+### Utils
+- http://localhost:3000/
+- http://localhost:3000/employees
+- http://localhost:3000/h2-console
+- http://localhost:3000/swagger-ui/index.html
+
+
+### Fetch to original project
+```bash
+git remote add upstream https://github.com/ninjaone/dundie-awards.git
+git fetch upstream
+git checkout main
+git merge upstream/main
+```
